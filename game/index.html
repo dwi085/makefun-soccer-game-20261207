@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Striker Showdown — 5-a-side Soccer</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1f14; color: #e8f5e9;
+    font-family: "Trebuchet MS", Verdana, sans-serif; }
+  #wrap { max-width: 1060px; margin: 0 auto; padding: 14px 12px 24px; text-align: center; }
+  h1 { margin: 2px 0 8px; font-size: 26px; letter-spacing: 1px; color: #ffd54f; }
+  h1 small { color: #a5d6a7; font-size: 14px; letter-spacing: 0; display: block; }
+  canvas { width: 100%; max-width: 1024px; height: auto; display: block; margin: 0 auto;
+    border: 3px solid #1b5e20; border-radius: 10px; background: #2e7d32;
+    box-shadow: 0 8px 30px rgba(0,0,0,.55); cursor: crosshair; }
+  #help { margin-top: 10px; font-size: 14px; line-height: 1.7; color: #c8e6c9; }
+  #help b { color: #fff; }
+  #selftest { font-family: monospace; font-size: 12px; color: #9ccc65; white-space: pre; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <h1>⚽ STRIKER SHOWDOWN <small>5-a-side soccer — Garuda FC vs Komodo FC</small></h1>
+  <canvas id="game" width="1024" height="640"></canvas>
+  <div id="help">
+    <b>Move:</b> WASD / Arrow keys &nbsp;·&nbsp; <b>Shoot at goal:</b> Space &nbsp;·&nbsp;
+    <b>Mouse:</b> click the pitch to shoot toward that spot, or click a spot to run there<br>
+    <b>P</b> pause &nbsp;·&nbsp; <b>M</b> sound on/off &nbsp;·&nbsp; <b>Enter</b> start / restart &nbsp;·&nbsp;
+    First to the final whistle wins — two 60-second halves.
+  </div>
+  <div id="selftest"></div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
